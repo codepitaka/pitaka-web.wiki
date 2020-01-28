@@ -16,11 +16,14 @@
 
 ## Post Draft Page
 `/blog={blog_id}/post={post_id}/draft/`
-
+- 유저는 글을 쓸 수 있다.
+- 유저는 글자 크기를 조정할 수 있다.(H1, H2, H3, basic text)
+- 유저의 글은 자동으로 저장된다. 또한, 유저는 자동 저장되는 것을 메시지를 통해 확인할 수 있다.
+- 유저는 우측 상단의 publish 버튼을 눌러서 글을 공개할 수 있다.
 
 ## Post Edit Page
 `/blog={blog_id}/post={post_id}/edit/`
-
+- 기능상 Post Draft Page와 같다.
 
 ## Posts Page
 `/blog={blog_id}/posts={published, draft}/`
