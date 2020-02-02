@@ -1,3 +1,16 @@
+# 2020.02.02 회고
+### 한 일
+- [웹 auto save editor draftPR](https://github.com/codepitaka/pitaka-web/pull/22)
+- [서버 update, create 요청 처리](https://github.com/codepitaka/pitaka-server/pull/18)
+
+### 아직 못한 일
+- 유저가 draft post에서 버튼 누르면, 해당 데이터 정보를 에디팅 창에서 열어주는 것.
+- CORS 처리
+
+### 협업 필수 사항
+- blog id관련 URL을 어떻게 짤 것인지 좀 더 생각해보기로 해요.
+- 제가 대화할 때, `질책`과 `토의` 구분을 잘 못하는지 궁금한 생각이 슬쩍 드는데, 저는 문제 책임 파악보다는, 문제 해결 중심으로 이야기가 되면 좋을 듯 싶어요.
+
 # 2020.01.26 회고
 ### 계획했던 일: 모두 못함.
 - [ ] css/html 체계적으로 관리할 수 있는 방법 찾기.
