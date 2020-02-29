@@ -1,3 +1,13 @@
+# 2020.02.29. 회고
+## 한 일
+- review app 관련 CORS 해결
+  - review app이 생성될 때마다 settings에서 config를 가져오도록 수정.
+- [PR32: gopherjs,vecty 코드로 옮겨가기에 앞서서 gopherjs,vecty를 사용하기에 적합하도록 프론트 환경을 재설정한다.](https://github.com/codepitaka/pitaka-web/pull/32)
+- 앞으로의 향방에 대한 의사결정.
+  - vecty를 테스트할 때 rendering 기법(server side rendering) 필요하지만 아직 vecty에서 [미지원](https://github.com/gopherjs/vecty#current-status).
+  - 따라서, 관련 기술을 앞으로 계속 찾아보거나 만들어보기로 하고, 일단은 js로 테스트 코드 작성 시작.
+- Fuck off corona19 !
+
 # 2020.02.09. 회고
 ## 한 일
 - 지난 작업 merge
